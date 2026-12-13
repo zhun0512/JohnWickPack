@@ -1,10 +1,11 @@
 {
 	"$schema": "https://raw.githubusercontent.com/atampy25/simple-mod-framework/main/Mod%20Manager/src/lib/manifest-schema.json",
-	"version": "1.1.4",
 	"id": "zhun0512.john_wick",
-	"name": "HITMAN 3 - John Wick Pack (v1.1.5)",
+	"authors": [ "zhun0512" ],
 	"description": "John Wick has arrived in HITMAN 3! Take on the role of the legendary assassin and eliminate your targets with style and precision.",
-	"authors": ["zhun0512"],
+	"version": "1.1.5",
+	"name": "HITMAN 3 - John Wick Pack (v1.1.5)",
+	"updateCheck": "https://github.com/zhun0512/JohnWickPack/releases/download/1.1.5/updates.json",
 	"frameworkVersion": "2.33.47",
 	"options": [
 		{
@@ -12,14 +13,14 @@
 			"name": "None",
 			"tooltip": "No changes were being made.",
 			"type": "select",
-			"contentFolders": ["modcontent/none"]
+			"contentFolders": [ "modcontent/none" ]
 		},
 		{
 			"group": "Head Replacement",
 			"name": "John Wick 1",
 			"tooltip": "All back hair style.",
 			"type": "select",
-			"contentFolders": ["modcontent/shared_johnwickhead", "modcontent/option_johnwickhead_1"],
+			"contentFolders": [ "modcontent/shared_johnwickhead", "modcontent/option_johnwickhead_1" ],
 			"image": "frameworkcontent/johnwick1.jpg"
 		},
 		{
@@ -27,7 +28,7 @@
 			"name": "John Wick 2",
 			"tooltip": "Medium hair style.",
 			"type": "select",
-			"contentFolders": ["modcontent/shared_johnwickhead", "modcontent/option_johnwickhead_2"],
+			"contentFolders": [ "modcontent/shared_johnwickhead", "modcontent/option_johnwickhead_2" ],
 			"image": "frameworkcontent/johnwick2.jpg"
 		},
 		{
@@ -35,15 +36,15 @@
 			"name": "None",
 			"tooltip": "No changes were being made.",
 			"type": "select",
-			"contentFolders": ["modcontent/none"]
+			"contentFolders": [ "modcontent/none" ]
 		},
 		{
 			"group": "Common Coin",
 			"name": "Gold Token",
 			"tooltip": "Retexture coin to look like gold token from john wick series.",
 			"type": "select",
-			"contentFolders": ["modcontent/content_coin"],
-			"blobsFolders": ["modcontent/blobs_coin"],
+			"contentFolders": [ "modcontent/content_coin" ],
+			"blobsFolders": [ "modcontent/blobs_coin" ],
 			"image": "frameworkcontent/coin.jpg"
 		},
 		{
@@ -51,15 +52,15 @@
 			"name": "None",
 			"tooltip": "No changes were being made.",
 			"type": "select",
-			"contentFolders": ["modcontent/none"]
+			"contentFolders": [ "modcontent/none" ]
 		},
 		{
 			"group": "47's Signature Suit",
 			"name": "Day Suit",
 			"tooltip": "Black suit, white shirt, black tie.",
 			"type": "select",
-			"contentFolders": ["modcontent/content_signaturesuit"],
-			"blobsFolders": ["modcontent/blobs_signaturesuit"],
+			"contentFolders": [ "modcontent/content_signaturesuit" ],
+			"blobsFolders": [ "modcontent/blobs_signaturesuit" ],
 			"image": "frameworkcontent/signaturesuit.jpg"
 		},
 		{
@@ -67,15 +68,15 @@
 			"name": "None",
 			"tooltip": "No changes were being made.",
 			"type": "select",
-			"contentFolders": ["modcontent/none"]
+			"contentFolders": [ "modcontent/none" ]
 		},
 		{
 			"group": "Absolution Suit",
 			"name": "Black Suit",
 			"tooltip": "Black suit, shirt, and tie.",
 			"type": "select",
-			"contentFolders": ["modcontent/content_absolution"],
-			"blobsFolders": ["modcontent/blobs_absolution"],
+			"contentFolders": [ "modcontent/content_absolution" ],
+			"blobsFolders": [ "modcontent/blobs_absolution" ],
 			"image": "frameworkcontent/absolution.jpg"
 		},
 		{
@@ -83,15 +84,15 @@
 			"name": "None",
 			"tooltip": "No changes were being made.",
 			"type": "select",
-			"contentFolders": ["modcontent/none"]
+			"contentFolders": [ "modcontent/none" ]
 		},
 		{
 			"group": "Terminus Suit",
 			"name": "Finale Suit",
 			"tooltip": "Black suit, vest and tie, white shirt.",
 			"type": "select",
-			"contentFolders": ["modcontent/content_terminus"],
-			"blobsFolders": ["modcontent/blobs_terminus"],
+			"contentFolders": [ "modcontent/content_terminus" ],
+			"blobsFolders": [ "modcontent/blobs_terminus" ],
 			"image": "frameworkcontent/terminus.jpg"
 		},
 		{
@@ -99,15 +100,15 @@
 			"name": "None",
 			"tooltip": "No changes were being made.",
 			"type": "select",
-			"contentFolders": ["modcontent/none"]
+			"contentFolders": [ "modcontent/none" ]
 		},
 		{
 			"group": "Midnight Black Suit",
 			"name": "Night Suit",
 			"tooltip": "Black suit, shirt, vest and tie.",
 			"type": "select",
-			"contentFolders": ["modcontent/content_blacksuit"],
-			"blobsFolders": ["modcontent/blobs_blacksuit"],
+			"contentFolders": [ "modcontent/content_blacksuit" ],
+			"blobsFolders": [ "modcontent/blobs_blacksuit" ],
 			"image": "frameworkcontent/blacksuit.jpg"
 		},
 		{
@@ -115,15 +116,15 @@
 			"name": "None",
 			"tooltip": "No changes were being made.",
 			"type": "select",
-			"contentFolders": ["modcontent/none"]
+			"contentFolders": [ "modcontent/none" ]
 		},
 		{
 			"group": "The Solstice Suit",
 			"name": "Italy Suit",
 			"tooltip": "Black suit, black turtle neck, no pin.",
 			"type": "select",
-			"contentFolders": ["modcontent/content_solsticeduck"],
-			"blobsFolders": ["modcontent/blobs_solsticeduck"],
+			"contentFolders": [ "modcontent/content_solsticeduck" ],
+			"blobsFolders": [ "modcontent/blobs_solsticeduck" ],
 			"image": "frameworkcontent/solsticeduck.jpg"
 		}
 	],
@@ -133,6 +134,5 @@
 			"toChunk": 0,
 			"portFromChunk1": false
 		}
-	],
-	"updateCheck": "https://github.com/zhun0512/JohnWickPack/releases/latest/download/updates.json"
+	]
 }

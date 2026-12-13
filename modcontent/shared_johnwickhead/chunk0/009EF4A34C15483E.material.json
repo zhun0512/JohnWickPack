@@ -1,0 +1,204 @@
+{
+	"$schema": "https://glaciermodding.org/schemas/material.schema.json",
+	"MATI": "009EF4A34C15483E",
+	"MATT": "00EC84C945B4E45E",
+	"MATB": "0025D6E13B3B8B13",
+	"MATE": "[[assembly:/_pro/characters/materialclasses/cutscene/basic_hair_nohashedalpha.materialclass].fx](dx11).pc_mate",
+	"ERES": "[assembly:/_pro/effects/templates/materialdescriptors/fx_md_char_flesh.template?/fx_md_char_flesh.entitytemplate].pc_entityresource",
+	"TYPE": "Standard",
+	"Material": {
+		"Instance": [
+			{
+				"Name": "male_nemesis_hair_02.mi",
+				"Tags": "",
+				"Binder": [
+					{
+						"Render State": [
+							{
+								"Name": "RenderState",
+								"Enabled": 1,
+								"Blend Enabled": 0,
+								"Decal Blend Diffuse": 0,
+								"Decal Blend Normal": 0,
+								"Decal Blend Specular": 0,
+								"Decal Blend Roughness": 0,
+								"Decal Blend Emission": 0,
+								"Alpha Test Enabled": 0,
+								"Alpha Reference": 255,
+								"Fog Enabled": 1,
+								"Culling Mode": "TwoSided",
+								"Z Bias": 0,
+								"Z Offset": 0.0,
+								"Subsurface Red": 2.299999952316284,
+								"Subsurface Green": 1.399999976158142,
+								"Subsurface Blue": 1.100000023841858,
+								"Subsurface Value": 0.8199999928474426
+							}
+						],
+						"Float Value": [
+							{
+								"Name": "gm_mTransform2D_01",
+								"Enabled": 1,
+								"Value": [1.0, -0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0]
+							},
+							{
+								"Name": "ConstantVector1D_06_Value",
+								"Enabled": 1,
+								"Value": 1.0
+							},
+							{
+								"Name": "ConstantVector1D_10_Value",
+								"Enabled": 1,
+								"Value": 1.0
+							},
+							{
+								"Name": "ConstantVector1D_04_Value",
+								"Enabled": 1,
+								"Value": 0.0
+							},
+							{
+								"Name": "ConstantVector1D_05_Value",
+								"Enabled": 1,
+								"Value": 1.0
+							},
+							{
+								"Name": "ConstantVector1D_09_Value",
+								"Enabled": 1,
+								"Value": 0.05000000074505806
+							},
+							{
+								"Name": "ConstantVector1D_03_Value",
+								"Enabled": 1,
+								"Value": 1.0
+							},
+							{
+								"Name": "ConstantVector1D_01_Value",
+								"Enabled": 1,
+								"Value": 0.6000000238418579
+							},
+							{
+								"Name": "ConstantVector1D_07_Value",
+								"Enabled": 1,
+								"Value": 0.15000000596046448
+							},
+							{
+								"Name": "ConstantVector1D_08_Value",
+								"Enabled": 1,
+								"Value": -0.20000000298023224
+							},
+							{
+								"Name": "ConstantVector1D_15_Value",
+								"Enabled": 1,
+								"Value": 0.0
+							},
+							{
+								"Name": "ConstantVector1D_16_Value",
+								"Enabled": 1,
+								"Value": 1.0
+							},
+							{
+								"Name": "ConstantVector1D_17_Value",
+								"Enabled": 1,
+								"Value": 0.5400000214576721
+							}
+						],
+						"Texture": [
+							{
+								"Name": "mapTexture2DNormal_01",
+								"Enabled": 1,
+								"Texture Id": "[assembly:/_pro/characters/assets/individuals/nemesis/textures/male_nemesis_hair_01.texture?/normal_a.tex](asnormalmap).pc_tex",
+								"Tiling U": "",
+								"Tiling V": "",
+								"Type": "AsNormalMap"
+							},
+							{
+								"Name": "mapTexture2D_03",
+								"Enabled": 1,
+								"Texture Id": "[assembly:/_pro/characters/assets/individuals/nemesis/textures/male_nemesis_hair_01.texture?/specular_a.tex](ascolormap).pc_tex",
+								"Tiling U": "",
+								"Tiling V": "",
+								"Type": "AsColorMap"
+							},
+							{
+								"Name": "mapTexture2D_01",
+								"Enabled": 1,
+								"Texture Id": "0035D0D6EF589FCD",
+								"Tiling U": "",
+								"Tiling V": "",
+								"Type": "AsColorMap"
+							},
+							{
+								"Name": "mapTexture2DCompoundNormal_01",
+								"Enabled": 1,
+								"Texture Id": "",
+								"Tiling U": "",
+								"Tiling V": "",
+								"Type": "AsCompoundNormal"
+							}
+						],
+						"Color": [
+							{
+								"Name": "ConstantColorRGB_05_Value",
+								"Enabled": 1,
+								"Value": [1.0, 1.0, 1.0]
+							},
+							{
+								"Name": "ConstantColorRGB_02_Value",
+								"Enabled": 1,
+								"Value": [1.0, 1.0, 1.0]
+							}
+						]
+					}
+				]
+			}
+		]
+	},
+	"Overrides": {},
+	"Flags": {
+		"Class": {
+			"REFLECTION2D": false,
+			"REFRACTION2D": false,
+			"LIGHTING": true,
+			"EMISSIVE": false,
+			"DISCARD": true,
+			"LM_SKIN": false,
+			"PRIMCLASS_STANDARD": true,
+			"PRIMCLASS_LINKED": false,
+			"PRIMCLASS_WEIGHTED": false,
+			"DOFOVERRIDE": false,
+			"USES_DEFAULT_VS": true,
+			"USES_SPRITE_SA_VS": false,
+			"USES_SPRITE_AO_VS": false,
+			"ALPHA": true,
+			"USES_SIMPLE_SHADER": true,
+			"DISABLE_INSTANCING": false,
+			"LM_HAIR": true,
+			"SAMPLE_LIGHTING": false,
+			"HORIZONMAPPING": false,
+			"UNKNOWN_3": false,
+			"UNKNOWN_4": false,
+			"UNKNOWN_5": false
+		},
+		"Instance": {
+			"OPAQUE_EMISSIVE": false,
+			"TRANS_EMISSIVE": false,
+			"TRANSADD_EMISSIVE": false,
+			"TRANSALL": false,
+			"OPAQUE_LIT": true,
+			"TRANS_LIT": false,
+			"DECAL": false,
+			"REFRACTIVE": false,
+			"LM_SKIN": false,
+			"LM_HAIR": false,
+			"FORCE_EMISSIVE": false,
+			"DISABLE_SHADER_LOD": true,
+			"DISCARD": false,
+			"DECAL_EMISSIVE": false,
+			"DECAL_ALL": false,
+			"WATER_CLIPPING": false,
+			"SAMPLE_LIGHTING": false,
+			"EXCLUDE_GLOBAL_SHADOWS": false,
+			"ALL": false
+		}
+	}
+}

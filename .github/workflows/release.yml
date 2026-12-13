@@ -22,7 +22,7 @@ jobs:
             - name: Set up Node.js
               uses: actions/setup-node@v3
               with:
-                  node-version: 20
+                  node-version: 24
 
             - name: Install dependencies
               run: |
@@ -145,9 +145,7 @@ jobs:
 
             - name: Format
               if: ${{ steps.newVersion.outputs.new-release-version }}
-              uses: actionsx/prettier@v2
-              with:
-                  args: --write .
+              run: npx prettier --write .
 
             - name: Commit changes
               if: ${{ steps.newVersion.outputs.new-release-version }}
@@ -160,7 +158,7 @@ jobs:
             - name: Generate changelog
               if: ${{ steps.newVersion.outputs.new-release-version }}
               id: changelog
-              uses: loopwerk/tag-changelog@v1.0.4
+              uses: loopwerk/tag-changelog@v1.7.0
               with:
                   token: ${{ secrets.GITHUB_TOKEN }}
                   config_file: .github/tag-changelog-config.js

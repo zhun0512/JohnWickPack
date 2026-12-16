@@ -1,15 +1,15 @@
 {
 	"$schema": "https://glaciermodding.org/schemas/material.schema.json",
-	"MATI": "006EBE4EFA92866B",
-	"MATT": "0086786DF93084F8",
-	"MATB": "003B0E65295DA60F",
+	"MATI": "00B520FC7657FFAB",
+	"MATT": "0067463EB2B8ADF5",
+	"MATB": "00DCF8AAAFA88D95",
 	"MATE": "[[assembly:/_pro/characters/materialclasses/basic_fabric.materialclass].fx](dx11).pc_mate",
 	"ERES": "[assembly:/_pro/effects/templates/materialdescriptors/fx_md_char_cloth.template?/fx_md_char_cloth.entitytemplate].pc_entityresource",
 	"TYPE": "Standard",
 	"Material": {
 		"Instance": [
 			{
-				"Name": "male_reg_dress_shirt_buttoned_up_02.mi",
+				"Name": "male_reg_dress_shirt_long_sleeve_02.mi",
 				"Tags": "",
 				"Binder": [
 					{
@@ -39,7 +39,7 @@
 							{
 								"Name": "mapTexture2DNormal_01",
 								"Enabled": 1,
-								"Texture Id": "[assembly:/_pro/characters/assets/_apparel/male/volumes_l01/dress_shirt/textures/male_reg_dress_shirt.texture?/normal_a.tex](asnormalmap).pc_tex",
+								"Texture Id": "[assembly:/_pro/characters/assets/_apparel/male/volumes_l01/dress_shirt/textures/male_reg_dress_shirt_long_sleeves_01.texture?/normal_a.tex](asnormalmap).pc_tex",
 								"Tiling U": "",
 								"Tiling V": "",
 								"Type": "AsNormalMap"
@@ -47,7 +47,7 @@
 							{
 								"Name": "mapTexture2D_03",
 								"Enabled": 1,
-								"Texture Id": "[assembly:/_pro/characters/assets/_apparel/male/volumes_l01/dress_shirt/textures/male_reg_dress_shirt.texture?/specular_a.tex](ascolormap).pc_tex",
+								"Texture Id": "[assembly:/_pro/characters/assets/_apparel/male/volumes_l01/dress_shirt/textures/male_reg_dress_shirt_long_sleeves_01.texture?/specular_a.tex](ascolormap).pc_tex",
 								"Tiling U": "",
 								"Tiling V": "",
 								"Type": "AsColorMap"
@@ -55,7 +55,7 @@
 							{
 								"Name": "mapTexture2D_01",
 								"Enabled": 1,
-								"Texture Id": "003301432D0679D2",
+								"Texture Id": "0001DF5F88F64A24",
 								"Tiling U": "",
 								"Tiling V": "",
 								"Type": "AsColorMap"
@@ -80,7 +80,7 @@
 							{
 								"Name": "ConstantVector1D_15_Value",
 								"Enabled": 1,
-								"Value": 1.0
+								"Value": 0.5
 							},
 							{
 								"Name": "ConstantVector1D_01_Value",
@@ -100,12 +100,12 @@
 							{
 								"Name": "ConstantVector1D_03_Value",
 								"Enabled": 1,
-								"Value": 0.7
+								"Value": 0.699999988079071
 							},
 							{
 								"Name": "ConstantVector1D_13_Value",
 								"Enabled": 1,
-								"Value": 0.1
+								"Value": 0.0
 							},
 							{
 								"Name": "ConstantVector1D_05_Value",
@@ -115,14 +115,14 @@
 							{
 								"Name": "ConstantVector1D_16_Value",
 								"Enabled": 1,
-								"Value": 0.2
+								"Value": 0.0
 							}
 						],
 						"Color": [
 							{
 								"Name": "Diffuse_Color_01_Value",
 								"Enabled": 1,
-								"Value": [1.0, 1.0, 1.0]
+								"Value": [0.141, 0.141, 0.141]
 							}
 						]
 					}

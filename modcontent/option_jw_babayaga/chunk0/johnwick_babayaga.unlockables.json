@@ -1,0 +1,25 @@
+{
+	"TOKEN_OUTFIT_JOHNWICK_BABAYAGA": {
+		"Id": "TOKEN_OUTFIT_JOHNWICK_BABAYAGA",
+		"Guid": "757fe10b-231a-4d6e-a775-bcca998c4aa8",
+		"Type": "disguise",
+		"Subtype": "tactical",
+		"ImageId": "",
+		"RMTPrice": -1,
+		"GamePrice": -1,
+		"IsPurchasable": false,
+		"IsPublished": true,
+		"IsDroppable": false,
+		"Capabilities": [],
+		"Qualities": {},
+		"Properties": {
+			"Quality": 2,
+			"Rarity": "common",
+			"LoadoutSlot": "disguise",
+			"IsConsumable": false,
+			"RepositoryId": "bf345eb4-09e9-4cb6-8c63-da40f7b701db",
+			"OrderIndex": 21
+		},
+		"Rarity": "common"
+	}
+}

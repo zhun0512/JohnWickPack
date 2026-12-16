@@ -1,0 +1,107 @@
+{
+	"tempHash": "00097AA87B144150",
+	"tbluHash": "00E738E7CF7A35E1",
+	"patch": [
+		{
+			"AddEntity": [
+				"feedb0e4b680aa5d",
+				{
+					"parent": "ba8ea9278df2079",
+					"name": "Char_Johnwick_Hero_Babayaga_M",
+					"factory": "[modules:/zglobaloutfitkit.class].pc_entitytype",
+					"blueprint": "[modules:/zglobaloutfitkit.class].pc_entityblueprint",
+					"properties": {
+						"m_eActorType": { "type": "EActorType", "value": "eAT_Hitman" },
+						"m_eSoundFootwearType": { "type": "EHM5SoundFootwearType", "value": "EFWT_SNEAKERS" },
+						"m_aCharSets": { "type": "TArray<SEntityTemplateReference>", "value": ["feedf293caaaa166"] },
+						"m_sId": { "type": "ZGuid", "value": "bf345eb4-09e9-4cb6-8c63-da40f7b701db" },
+						"m_bCanCallForHelp": { "type": "bool", "value": true },
+						"m_sCommonName": { "type": "ZString", "value": "JohnWick_Babayaga" },
+						"m_sTitle": { "type": "ZString", "value": "JohnWick Babayaga" },
+						"m_eOutfitAICategory": { "type": "EOutfitAICategory", "value": "OAC_47Suit" },
+						"m_rNameTextResource": {
+							"type": "ZRuntimeResourceID",
+							"value": { "resource": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/outfits_johnwick.sweetmenutext?/char_johnwick_hero_babayaga_m_name.sweetline].pc_sweetline", "flag": "5F" }
+						},
+						"m_rDescriptionTextResource": {
+							"type": "ZRuntimeResourceID",
+							"value": { "resource": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/outfits_johnwick.sweetmenutext?/char_johnwick_hero_babayaga_m_desc.sweetline].pc_sweetline", "flag": "5F" }
+						},
+						"m_bHeroDisguiseAvailable": { "type": "bool", "value": true },
+						"m_bIsHitmanSuit": { "type": "bool", "value": true }
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"feedf293caaaa166",
+				{
+					"parent": "feedb0e4b680aa5d",
+					"name": "Charset_Johnwick_Hero_Babayaga_M",
+					"factory": "003BEA825F2921F7",
+					"blueprint": "00D63D6BB65F8C3D"
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"feed60c52f6aa745",
+				{
+					"parent": "feedb0e4b680aa5d",
+					"name": "Prof_Agent47",
+					"factory": "[assembly:/_pro/design/actor/profession.template?/prof_agent47.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_agent47.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_aHolders": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["feedb0e4b680aa5d"],
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"feed59179c1d8a0b",
+				{
+					"parent": "feedb0e4b680aa5d",
+					"name": "Prof_Hero_SignatureSuit",
+					"factory": "[assembly:/_pro/design/actor/profession.template?/prof_hero_signaturesuit.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_hero_signaturesuit.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_aHolders": { "type": "TArray<SEntityTemplateReference>", "value": ["feedb0e4b680aa5d"] }
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"feed831745fa7deb",
+				{
+					"parent": "feedb0e4b680aa5d",
+					"name": "KeywordEntity_FOLEY_SUIT47",
+					"factory": "[assembly:/_pro/design/gamecore/keywords/keywordsound.template?/keywordentity_foley_outfit_suit47.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordsound.template?/keywordentity_foley_outfit_suit47.entitytemplate].pc_entityblueprint",
+					"properties": { "m_rHolder": { "type": "SEntityTemplateReference", "value": "feedb0e4b680aa5d" } }
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"feedc17591e7d787",
+				{
+					"parent": "feedb0e4b680aa5d",
+					"name": "Keyword_Prof_Class_Default",
+					"factory": "007A51A2AFEC0D1A",
+					"blueprint": "00B0282A41C1CF2E",
+					"properties": {
+						"m_aHolders": { "type": "TArray<SEntityTemplateReference>", "value": ["feedb0e4b680aa5d"] }
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 6
+}

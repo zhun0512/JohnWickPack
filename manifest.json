@@ -3,20 +3,20 @@
 	"id": "zhun0512.john_wick",
 	"authors": [ "zhun0512" ],
 	"description": "John Wick has arrived in HITMAN 3! Take on the role of the legendary assassin and eliminate your targets with style and precision.",
-	"version": "1.1.5",
-	"name": "HITMAN 3 - John Wick Pack (v1.1.5)",
-	"updateCheck": "https://github.com/zhun0512/JohnWickPack/releases/download/1.1.5/updates.json",
+	"version": "1.1.6",
+	"name": "HITMAN 3 - John Wick Pack (v1.1.6)",
+	"updateCheck": "https://github.com/zhun0512/JohnWickPack/releases/latest/download/updates.json",
 	"frameworkVersion": "2.33.47",
 	"options": [
 		{
-			"group": "Head Replacement",
+			"group": "John Wick Hair Style",
 			"name": "None",
 			"tooltip": "No changes were being made.",
 			"type": "select",
 			"contentFolders": [ "modcontent/none" ]
 		},
 		{
-			"group": "Head Replacement",
+			"group": "John Wick Hair Style",
 			"name": "John Wick 1",
 			"tooltip": "All back hair style.",
 			"type": "select",
@@ -24,7 +24,7 @@
 			"image": "frameworkcontent/johnwick1.jpg"
 		},
 		{
-			"group": "Head Replacement",
+			"group": "John Wick Hair Style",
 			"name": "John Wick 2",
 			"tooltip": "Medium hair style.",
 			"type": "select",
@@ -32,100 +32,145 @@
 			"image": "frameworkcontent/johnwick2.jpg"
 		},
 		{
-			"group": "Common Coin",
+			"group": "Gold Continental Coins",
 			"name": "None",
 			"tooltip": "No changes were being made.",
 			"type": "select",
 			"contentFolders": [ "modcontent/none" ]
 		},
 		{
-			"group": "Common Coin",
-			"name": "Gold Token",
-			"tooltip": "Retexture coin to look like gold token from john wick series.",
+			"group": "Gold Continental Coins",
+			"name": "Common Coins",
+			"tooltip": "Retexture Common Coins to look like Gold Continental Coins from John Wick series.",
 			"type": "select",
 			"contentFolders": [ "modcontent/content_coin" ],
 			"blobsFolders": [ "modcontent/blobs_coin" ],
 			"image": "frameworkcontent/coin.jpg"
 		},
 		{
-			"group": "47's Signature Suit",
+			"group": "Babayaga Suit",
 			"name": "None",
 			"tooltip": "No changes were being made.",
 			"type": "select",
 			"contentFolders": [ "modcontent/none" ]
 		},
 		{
-			"group": "47's Signature Suit",
-			"name": "Day Suit",
-			"tooltip": "Black suit, white shirt, black tie.",
+			"group": "Babayaga Suit",
+			"name": "Midnight Black Suit",
+			"tooltip": "Replace Midnight Black Suit, change it into three piece black suit.",
 			"type": "select",
-			"contentFolders": [ "modcontent/content_signaturesuit" ],
-			"blobsFolders": [ "modcontent/blobs_signaturesuit" ],
-			"image": "frameworkcontent/signaturesuit.jpg"
-		},
-		{
-			"group": "Absolution Suit",
-			"name": "None",
-			"tooltip": "No changes were being made.",
-			"type": "select",
-			"contentFolders": [ "modcontent/none" ]
-		},
-		{
-			"group": "Absolution Suit",
-			"name": "Black Suit",
-			"tooltip": "Black suit, shirt, and tie.",
-			"type": "select",
-			"contentFolders": [ "modcontent/content_absolution" ],
-			"blobsFolders": [ "modcontent/blobs_absolution" ],
-			"image": "frameworkcontent/absolution.jpg"
-		},
-		{
-			"group": "Terminus Suit",
-			"name": "None",
-			"tooltip": "No changes were being made.",
-			"type": "select",
-			"contentFolders": [ "modcontent/none" ]
-		},
-		{
-			"group": "Terminus Suit",
-			"name": "Finale Suit",
-			"tooltip": "Black suit, vest and tie, white shirt.",
-			"type": "select",
-			"contentFolders": [ "modcontent/content_terminus" ],
-			"blobsFolders": [ "modcontent/blobs_terminus" ],
-			"image": "frameworkcontent/terminus.jpg"
-		},
-		{
-			"group": "Midnight Black Suit",
-			"name": "None",
-			"tooltip": "No changes were being made.",
-			"type": "select",
-			"contentFolders": [ "modcontent/none" ]
-		},
-		{
-			"group": "Midnight Black Suit",
-			"name": "Night Suit",
-			"tooltip": "Black suit, shirt, vest and tie.",
-			"type": "select",
-			"contentFolders": [ "modcontent/content_blacksuit" ],
+			"contentFolders": [ "modcontent/shared_jw_babayaga", "modcontent/option_blacksuit" ],
 			"blobsFolders": [ "modcontent/blobs_blacksuit" ],
-			"image": "frameworkcontent/blacksuit.jpg"
+			"image": "frameworkcontent/jw_babayaga.jpg"
 		},
 		{
-			"group": "The Solstice Suit",
+			"group": "Babayaga Suit",
+			"name": "Peacock Addon",
+			"tooltip": "Required Peacock Server, Added Babayaga Suit to John Wick category as an new outfit.",
+			"type": "select",
+			"contentFolders": [ "modcontent/shared_jw_babayaga", "modcontent/option_jw_babayaga" ],
+			"blobsFolders": [ "modcontent/blobs_jw_babayaga" ],
+			"image": "frameworkcontent/jw_babayaga.jpg"
+		},
+		{
+			"group": "Turtleneck Suit",
 			"name": "None",
 			"tooltip": "No changes were being made.",
 			"type": "select",
 			"contentFolders": [ "modcontent/none" ]
 		},
 		{
-			"group": "The Solstice Suit",
-			"name": "Italy Suit",
-			"tooltip": "Black suit, black turtle neck, no pin.",
+			"group": "Turtleneck Suit",
+			"name": "The Solstice Suit",
+			"tooltip": "Replace The Solstice Suit, change it into black turtle neck suit.",
 			"type": "select",
-			"contentFolders": [ "modcontent/content_solsticeduck" ],
+			"contentFolders": [ "modcontent/option_solsticeduck" ],
 			"blobsFolders": [ "modcontent/blobs_solsticeduck" ],
-			"image": "frameworkcontent/solsticeduck.jpg"
+			"image": "frameworkcontent/jw_turtleneck.jpg"
+		},
+		{
+			"group": "Turtleneck Suit",
+			"name": "Peacock Addon",
+			"tooltip": "Required Peacock Server, Added Turtleneck Suit to John Wick category as an new outfit.",
+			"type": "select",
+			"contentFolders": [ "modcontent/option_jw_turtleneck" ],
+			"blobsFolders": [ "modcontent/blobs_jw_turtleneck" ],
+			"image": "frameworkcontent/jw_turtleneck.jpg"
+		},
+		{
+			"group": "Day Suit",
+			"name": "None",
+			"tooltip": "No changes were being made.",
+			"type": "select",
+			"contentFolders": [ "modcontent/none" ]
+		},
+		{
+			"group": "Day Suit",
+			"name": "47's Signature Suit",
+			"tooltip": "Replace 47's Signature Suit, change it into two piece suit, white shirt with black tie.",
+			"type": "select",
+			"contentFolders": [ "modcontent/option_signaturesuit" ],
+			"blobsFolders": [ "modcontent/blobs_signaturesuit" ],
+			"image": "frameworkcontent/jw_day.jpg"
+		},
+		{
+			"group": "Day Suit",
+			"name": "Peacock Addon",
+			"tooltip": "Required Peacock Server, Added Day Suit to John Wick category as an new outfit.",
+			"type": "select",
+			"contentFolders": [ "modcontent/option_jw_day" ],
+			"blobsFolders": [ "modcontent/blobs_jw_day" ],
+			"image": "frameworkcontent/jw_day.jpg"
+		},
+		{
+			"group": "Parabellum Suit",
+			"name": "None",
+			"tooltip": "No changes were being made.",
+			"type": "select",
+			"contentFolders": [ "modcontent/none" ]
+		},
+		{
+			"group": "Parabellum Suit",
+			"name": "Absolution Suit",
+			"tooltip": "Replace Absolution Suit, change it into two piece black suit.",
+			"type": "select",
+			"contentFolders": [ "modcontent/shared_jw_parabellum", "modcontent/option_absolution" ],
+			"blobsFolders": [ "modcontent/blobs_absolution" ],
+			"image": "frameworkcontent/jw_parabellum.jpg"
+		},
+		{
+			"group": "Parabellum Suit",
+			"name": "Peacock Addon",
+			"tooltip": "Required Peacock Server, Added Parabellum Suit to John Wick category as an new outfit.",
+			"type": "select",
+			"contentFolders": [ "modcontent/shared_jw_parabellum", "modcontent/option_jw_parabellum" ],
+			"blobsFolders": [ "modcontent/blobs_jw_parabellum" ],
+			"image": "frameworkcontent/jw_parabellum.jpg"
+		},
+		{
+			"group": "Finale Suit",
+			"name": "None",
+			"tooltip": "No changes were being made.",
+			"type": "select",
+			"contentFolders": [ "modcontent/none" ]
+		},
+		{
+			"group": "Finale Suit",
+			"name": "Terminus Suit",
+			"tooltip": "Replace Terminus Suit, change it into three piece suit with white shirt.",
+			"type": "select",
+			"contentFolders": [ "modcontent/shared_jw_finale", "modcontent/option_terminus" ],
+			"blobsFolders": [ "modcontent/blobs_terminus" ],
+			"image": "frameworkcontent/jw_finale.jpg"
+		},
+		{
+			"group": "Finale Suit",
+			"name": "Peacock Addon",
+			"tooltip": "Required Peacock Server, Added Finale Suit to John Wick category as an new outfit.",
+			"type": "select",
+			"contentFolders": [ "modcontent/shared_jw_finale", "modcontent/option_jw_finale" ],
+			"blobsFolders": [ "modcontent/blobs_jw_finale" ],
+			"image": "frameworkcontent/jw_finale.jpg"
 		}
 	],
 	"dependencies": [

@@ -1,0 +1,14 @@
+{
+	"7d99c959-0ff5-4108-b021-97ac2dcdec1c": {
+		"ID_": "7d99c959-0ff5-4108-b021-97ac2dcdec1c",
+		"CommonName": "Char_Johnwick_Hero_Parabellum_M",
+		"Description": "char_johnwick_hero_parabellum_m_desc_e6c8d291-70b6-4e69-8ab6-639ea96f3cef",
+		"HeroDisguiseAvailable": true,
+		"Image": "images/unlockables_override/47_outfits_johnwick_parabellum.jpg",
+		"IsHitmanSuit": true,
+		"Name": "char_johnwick_hero_parabellum_m_name_e6c8d291-70b6-4e69-8ab6-639ea96f3cef",
+		"Category": "",
+		"ImageTransparent": "",
+		"TokenID": "TOKEN_OUTFIT_JOHNWICK_PARABELLUM"
+	}
+}

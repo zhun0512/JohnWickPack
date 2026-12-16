@@ -1,0 +1,14 @@
+{
+	"bf345eb4-09e9-4cb6-8c63-da40f7b701db": {
+		"ID_": "bf345eb4-09e9-4cb6-8c63-da40f7b701db",
+		"CommonName": "Char_Johnwick_Hero_Babayaga_M",
+		"Description": "char_johnwick_hero_babayaga_m_desc",
+		"HeroDisguiseAvailable": true,
+		"Image": "images/unlockables_override/47_outfits_johnwick_babayaga.jpg",
+		"IsHitmanSuit": true,
+		"Name": "char_johnwick_hero_babayaga_m_name",
+		"Category": "",
+		"ImageTransparent": "",
+		"TokenID": "TOKEN_OUTFIT_JOHNWICK_BABAYAGA"
+	}
+}

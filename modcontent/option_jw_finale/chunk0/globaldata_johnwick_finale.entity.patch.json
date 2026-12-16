@@ -1,0 +1,107 @@
+{
+	"tempHash": "00097AA87B144150",
+	"tbluHash": "00E738E7CF7A35E1",
+	"patch": [
+		{
+			"AddEntity": [
+				"feed84760c43f06b",
+				{
+					"parent": "ba8ea9278df2079",
+					"name": "Char_Johnwick_Hero_Finale_M",
+					"factory": "[modules:/zglobaloutfitkit.class].pc_entitytype",
+					"blueprint": "[modules:/zglobaloutfitkit.class].pc_entityblueprint",
+					"properties": {
+						"m_eActorType": { "type": "EActorType", "value": "eAT_Hitman" },
+						"m_eSoundFootwearType": { "type": "EHM5SoundFootwearType", "value": "EFWT_SNEAKERS" },
+						"m_aCharSets": { "type": "TArray<SEntityTemplateReference>", "value": ["feede52aec009988"] },
+						"m_sId": { "type": "ZGuid", "value": "817ddb7f-76a0-42e0-ab9a-dbee5ef5c422" },
+						"m_bCanCallForHelp": { "type": "bool", "value": true },
+						"m_sCommonName": { "type": "ZString", "value": "JohnWick_Finale" },
+						"m_sTitle": { "type": "ZString", "value": "JohnWick Finale" },
+						"m_eOutfitAICategory": { "type": "EOutfitAICategory", "value": "OAC_47Suit" },
+						"m_rNameTextResource": {
+							"type": "ZRuntimeResourceID",
+							"value": { "resource": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/outfits_johnwick.sweetmenutext?/char_johnwick_hero_finale_m_name_d2cde75d-9f03-4579-9839-d4040fa4d472.sweetline].pc_sweetline", "flag": "5F" }
+						},
+						"m_rDescriptionTextResource": {
+							"type": "ZRuntimeResourceID",
+							"value": { "resource": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/outfits_johnwick.sweetmenutext?/char_johnwick_hero_finale_m_desc_d2cde75d-9f03-4579-9839-d4040fa4d472.sweetline].pc_sweetline", "flag": "5F" }
+						},
+						"m_bHeroDisguiseAvailable": { "type": "bool", "value": true },
+						"m_bIsHitmanSuit": { "type": "bool", "value": true }
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"feede52aec009988",
+				{
+					"parent": "feed84760c43f06b",
+					"name": "Charset_Johnwick_Hero_Finale_M",
+					"factory": "0023C3778BB4028E",
+					"blueprint": "00DA9C6DCDE34E90"
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"feeddfdc5142b6cd",
+				{
+					"parent": "feed84760c43f06b",
+					"name": "Prof_Agent47",
+					"factory": "[assembly:/_pro/design/actor/profession.template?/prof_agent47.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_agent47.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_aHolders": {
+							"type": "TArray<SEntityTemplateReference>",
+							"value": ["feed84760c43f06b"],
+							"postInit": true
+						}
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"feed23953c9bf830",
+				{
+					"parent": "feed84760c43f06b",
+					"name": "Prof_Hero_SignatureSuit",
+					"factory": "[assembly:/_pro/design/actor/profession.template?/prof_hero_signaturesuit.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/actor/profession.template?/prof_hero_signaturesuit.entitytemplate].pc_entityblueprint",
+					"properties": {
+						"m_aHolders": { "type": "TArray<SEntityTemplateReference>", "value": ["feed84760c43f06b"] }
+					}
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"feed32915b634679",
+				{
+					"parent": "feed84760c43f06b",
+					"name": "KeywordEntity_FOLEY_SUIT47",
+					"factory": "[assembly:/_pro/design/gamecore/keywords/keywordsound.template?/keywordentity_foley_outfit_suit47.entitytemplate].pc_entitytype",
+					"blueprint": "[assembly:/_pro/design/gamecore/keywords/keywordsound.template?/keywordentity_foley_outfit_suit47.entitytemplate].pc_entityblueprint",
+					"properties": { "m_rHolder": { "type": "SEntityTemplateReference", "value": "feed84760c43f06b" } }
+				}
+			]
+		},
+		{
+			"AddEntity": [
+				"feed3e9f58251d98",
+				{
+					"parent": "feed84760c43f06b",
+					"name": "Keyword_Prof_Class_Default",
+					"factory": "007A51A2AFEC0D1A",
+					"blueprint": "00B0282A41C1CF2E",
+					"properties": {
+						"m_aHolders": { "type": "TArray<SEntityTemplateReference>", "value": ["feed84760c43f06b"] }
+					}
+				}
+			]
+		}
+	],
+	"patchVersion": 6
+}

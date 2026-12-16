@@ -1,0 +1,125 @@
+{
+  "hash": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/outfits_johnwick.sweetmenutext].pc_localized-textlist",
+  "languages": {
+    "xx": {
+      "CHAR_JOHNWICK_HERO_BABAYAGA_M_NAME": "Babayaga Suit",
+      "CHAR_JOHNWICK_HERO_BABAYAGA_M_DESC": "Babayaga Suit DESC",
+      "CHAR_JOHNWICK_HERO_TURTLENECK_M_NAME_2670D855-6054-4F52-AE6E-141B9598F51A": "Turtleneck Suit",
+      "CHAR_JOHNWICK_HERO_TURTLENECK_M_DESC_2670D855-6054-4F52-AE6E-141B9598F51A": "Turtleneck Suit DESC",
+      "CHAR_JOHNWICK_HERO_DAY_M_NAME_9BFDA4AF-AB15-49C2-8017-5FE980B1F047": "Day Suit",
+      "CHAR_JOHNWICK_HERO_DAY_M_DESC_9BFDA4AF-AB15-49C2-8017-5FE980B1F047": "Day Suit DESC",
+      "CHAR_JOHNWICK_HERO_PARABELLUM_M_NAME_E6C8D291-70B6-4E69-8AB6-639EA96F3CEF": "Parabellum Suit",
+      "CHAR_JOHNWICK_HERO_PARABELLUM_M_DESC_E6C8D291-70B6-4E69-8AB6-639EA96F3CEF": "Parabellum Suit DESC",
+      "CHAR_JOHNWICK_HERO_FINALE_M_NAME_D2CDE75D-9F03-4579-9839-D4040FA4D472": "Finale Suit",
+      "CHAR_JOHNWICK_HERO_FINALE_M_DESC_D2CDE75D-9F03-4579-9839-D4040FA4D472": "Finale Suit DESC"
+    },
+    "en": {
+      "CHAR_JOHNWICK_HERO_BABAYAGA_M_NAME": "Babayaga Suit",
+      "CHAR_JOHNWICK_HERO_BABAYAGA_M_DESC": "Tailored for lethal elegance, this all-black three-piece suit marks the return of the Baba Yaga. Exclusively crafted for close-quarters vengeance.",
+      "CHAR_JOHNWICK_HERO_TURTLENECK_M_NAME_2670D855-6054-4F52-AE6E-141B9598F51A": "Turtleneck Suit",
+      "CHAR_JOHNWICK_HERO_TURTLENECK_M_DESC_2670D855-6054-4F52-AE6E-141B9598F51A": "An older, all-black suit paired with a turtleneck, worn for discreet travel and reclaiming past gear before the storm.",
+      "CHAR_JOHNWICK_HERO_DAY_M_NAME_9BFDA4AF-AB15-49C2-8017-5FE980B1F047": "Day Suit",
+      "CHAR_JOHNWICK_HERO_DAY_M_DESC_9BFDA4AF-AB15-49C2-8017-5FE980B1F047": "An Italian-cut black suit tailored for daytime social affairs, discreetly reinforced with a bulletproof lining for lethal engagements.",
+      "CHAR_JOHNWICK_HERO_PARABELLUM_M_NAME_E6C8D291-70B6-4E69-8AB6-639EA96F3CEF": "Parabellum Suit",
+      "CHAR_JOHNWICK_HERO_PARABELLUM_M_DESC_E6C8D291-70B6-4E69-8AB6-639EA96F3CEF": "An all-black tactical suit woven for total war. Tailored with ballistic resilience and forged for parabellum.",
+      "CHAR_JOHNWICK_HERO_FINALE_M_NAME_D2CDE75D-9F03-4579-9839-D4040FA4D472": "Finale Suit",
+      "CHAR_JOHNWICK_HERO_FINALE_M_DESC_D2CDE75D-9F03-4579-9839-D4040FA4D472": "A tailored 42 regular black three-piece suit crafted from heavy-duty Kevlar, with latest in ballistic chic, appropriate for all formal occasions, ensuring a man looks his absolute best."
+    },
+    "fr": {
+      "CHAR_JOHNWICK_HERO_BABAYAGA_M_NAME": "Costume Babayaga",
+      "CHAR_JOHNWICK_HERO_BABAYAGA_M_DESC": "Conçu pour une élégance redoutable, ce costume trois-pièces entièrement noir marque le retour de Baba Yaga. Créé exclusivement pour une vengeance menée au corps à corps.",
+      "CHAR_JOHNWICK_HERO_TURTLENECK_M_NAME_2670D855-6054-4F52-AE6E-141B9598F51A": "Costume à col roulé",
+      "CHAR_JOHNWICK_HERO_TURTLENECK_M_DESC_2670D855-6054-4F52-AE6E-141B9598F51A": "Une combinaison entièrement noire, d’un modèle ancien, associée à un col roulé ; une tenue portée pour des déplacements discrets et pour récupérer d’anciens équipements avant la tempête.",
+      "CHAR_JOHNWICK_HERO_DAY_M_NAME_9BFDA4AF-AB15-49C2-8017-5FE980B1F047": "Tailleur de jour",
+      "CHAR_JOHNWICK_HERO_DAY_M_DESC_9BFDA4AF-AB15-49C2-8017-5FE980B1F047": "Un costume noir à coupe italienne, conçu pour les événements mondains en journée et discrètement doté d’une doublure pare-balles en prévision d’affrontements mortels.",
+      "CHAR_JOHNWICK_HERO_PARABELLUM_M_NAME_E6C8D291-70B6-4E69-8AB6-639EA96F3CEF": "Costume Parabellum",
+      "CHAR_JOHNWICK_HERO_PARABELLUM_M_DESC_E6C8D291-70B6-4E69-8AB6-639EA96F3CEF": "Une tenue tactique entièrement noire, conçue pour une guerre totale. Façonnée pour offrir une résistance balistique et forgée pour le combat.",
+      "CHAR_JOHNWICK_HERO_FINALE_M_NAME_D2CDE75D-9F03-4579-9839-D4040FA4D472": "Tenue de finale",
+      "CHAR_JOHNWICK_HERO_FINALE_M_DESC_D2CDE75D-9F03-4579-9839-D4040FA4D472": "Un costume trois-pièces noir, taille 42 (coupe standard), confectionné sur mesure en Kevlar ultra-résistant ; alliant le summum du style balistique, il est idéal pour toutes les occasions formelles et garantit à celui qui le porte une allure impeccable. "
+    },
+    "it": {
+      "CHAR_JOHNWICK_HERO_BABAYAGA_M_NAME": "Completo Babayaga",
+      "CHAR_JOHNWICK_HERO_BABAYAGA_M_DESC": "Su misura per un'eleganza letale, questo completo nero a tre pezzi segna il ritorno di Baba Yaga. Realizzato esclusivamente per vendetta ravvicinata.",
+      "CHAR_JOHNWICK_HERO_TURTLENECK_M_NAME_2670D855-6054-4F52-AE6E-141B9598F51A": "Completo a collo alto",
+      "CHAR_JOHNWICK_HERO_TURTLENECK_M_DESC_2670D855-6054-4F52-AE6E-141B9598F51A": "Un completo nero vecchio abbinato a un dolcevita, indossato per viaggi discreti e recuperare attrezzatura passata prima della tempesta.",
+      "CHAR_JOHNWICK_HERO_DAY_M_NAME_9BFDA4AF-AB15-49C2-8017-5FE980B1F047": "Abito da giorno",
+      "CHAR_JOHNWICK_HERO_DAY_M_DESC_9BFDA4AF-AB15-49C2-8017-5FE980B1F047": "Un completo nero taglio italiano su misura per eventi sociali diurni, discretamente rinforzato con una fodera antiproiettile per incontri letali.",
+      "CHAR_JOHNWICK_HERO_PARABELLUM_M_NAME_E6C8D291-70B6-4E69-8AB6-639EA96F3CEF": "Completo Parabellum",
+      "CHAR_JOHNWICK_HERO_PARABELLUM_M_DESC_E6C8D291-70B6-4E69-8AB6-639EA96F3CEF": "Una tuta tattica tutta nera tessuta per la guerra totale. Su misura con resistenza balistica e forgiata per parabellum.",
+      "CHAR_JOHNWICK_HERO_FINALE_M_NAME_D2CDE75D-9F03-4579-9839-D4040FA4D472": "Abito finale",
+      "CHAR_JOHNWICK_HERO_FINALE_M_DESC_D2CDE75D-9F03-4579-9839-D4040FA4D472": "Un completo nero tre pezzi su misura taglia 42 in Kevlar resistente, con l'ultima moda balistica, perfetto per tutte le occasioni formali, assicurando che un uomo appaia al meglio."
+    },
+    "de": {
+      "CHAR_JOHNWICK_HERO_BABAYAGA_M_NAME": "Babayaga-Anzug",
+      "CHAR_JOHNWICK_HERO_BABAYAGA_M_DESC": "Dieser komplett schwarze, dreiteilige Anzug – konzipiert für tödliche Eleganz – markiert die Rückkehr der „Baba Yaga“. Exklusiv gefertigt für Racheakte im Nahkampf.",
+      "CHAR_JOHNWICK_HERO_TURTLENECK_M_NAME_2670D855-6054-4F52-AE6E-141B9598F51A": "Anzug mit Rollkragen",
+      "CHAR_JOHNWICK_HERO_TURTLENECK_M_DESC_2670D855-6054-4F52-AE6E-141B9598F51A": "Ein älterer, komplett schwarzer Anzug, kombiniert mit einem Rollkragenpullover – getragen für unauffällige Reisen und um sich vor dem Sturm die eigene Ausrüstung von früher zurückzuholen.",
+      "CHAR_JOHNWICK_HERO_DAY_M_NAME_9BFDA4AF-AB15-49C2-8017-5FE980B1F047": "Tagesanzug",
+      "CHAR_JOHNWICK_HERO_DAY_M_DESC_9BFDA4AF-AB15-49C2-8017-5FE980B1F047": "Ein schwarzer Anzug im italienischen Schnitt, konzipiert für gesellschaftliche Anlässe am Tag und diskret mit einer kugelsicheren Einlage für tödliche Auseinandersetzungen versehen.",
+      "CHAR_JOHNWICK_HERO_PARABELLUM_M_NAME_E6C8D291-70B6-4E69-8AB6-639EA96F3CEF": "Parabellum-Anzug",
+      "CHAR_JOHNWICK_HERO_PARABELLUM_M_DESC_E6C8D291-70B6-4E69-8AB6-639EA96F3CEF": "Ein komplett schwarzer taktischer Anzug, gefertigt für den totalen Krieg. Ausgelegt auf ballistische Widerstandsfähigkeit und geschmiedet für den Ernstfall.",
+      "CHAR_JOHNWICK_HERO_FINALE_M_NAME_D2CDE75D-9F03-4579-9839-D4040FA4D472": "Finaler Anzug",
+      "CHAR_JOHNWICK_HERO_FINALE_M_DESC_D2CDE75D-9F03-4579-9839-D4040FA4D472": "Ein maßgeschneiderter, dreiteiliger schwarzer Anzug (Größe 42, reguläre Passform) aus robustem Kevlar – ein Beispiel für modernste ballistische Eleganz, perfekt für alle formellen Anlässe und ein Garant für einen rundum erstklassigen Auftritt."
+    },
+    "es": {
+      "CHAR_JOHNWICK_HERO_BABAYAGA_M_NAME": "Traje de Babayaga",
+      "CHAR_JOHNWICK_HERO_BABAYAGA_M_DESC": "Diseñado para una elegancia letal, este traje de tres piezas totalmente negro marca el regreso de Baba Yaga. Confeccionado exclusivamente para ejecutar una venganza en el combate cuerpo a cuerpo.",
+      "CHAR_JOHNWICK_HERO_TURTLENECK_M_NAME_2670D855-6054-4F52-AE6E-141B9598F51A": "Traje con cuello de tortuga",
+      "CHAR_JOHNWICK_HERO_TURTLENECK_M_DESC_2670D855-6054-4F52-AE6E-141B9598F51A": "Un traje antiguo, completamente negro, combinado con un jersey de cuello alto; lo lleva puesto para viajar con discreción y recuperar equipo de antaño antes de la tormenta.",
+      "CHAR_JOHNWICK_HERO_DAY_M_NAME_9BFDA4AF-AB15-49C2-8017-5FE980B1F047": "Traje de día",
+      "CHAR_JOHNWICK_HERO_DAY_M_DESC_9BFDA4AF-AB15-49C2-8017-5FE980B1F047": "Un traje negro de corte italiano, confeccionado para eventos sociales diurnos y discretamente reforzado con un forro antibalas para enfrentamientos letales.",
+      "CHAR_JOHNWICK_HERO_PARABELLUM_M_NAME_E6C8D291-70B6-4E69-8AB6-639EA96F3CEF": "Traje Parabellum",
+      "CHAR_JOHNWICK_HERO_PARABELLUM_M_DESC_E6C8D291-70B6-4E69-8AB6-639EA96F3CEF": "Un traje táctico completamente negro, confeccionado para la guerra total. Diseñado con resistencia balística y forjado para el combate.",
+      "CHAR_JOHNWICK_HERO_FINALE_M_NAME_D2CDE75D-9F03-4579-9839-D4040FA4D472": "Traje del final",
+      "CHAR_JOHNWICK_HERO_FINALE_M_DESC_D2CDE75D-9F03-4579-9839-D4040FA4D472": "Un traje negro de tres piezas, talla 42 (corte estándar), confeccionado a medida en Kevlar de alta resistencia; una prenda que combina lo último en estilo balístico y resulta idónea para cualquier ocasión formal, garantizando que el hombre que lo viste luzca impecable."
+    },
+    "ru": {
+      "CHAR_JOHNWICK_HERO_BABAYAGA_M_NAME": "Костюм Бабы-яги",
+      "CHAR_JOHNWICK_HERO_BABAYAGA_M_DESC": "Этот полностью черный костюм-тройка, воплощающий смертоносную элегантность, знаменует возвращение Бабы-Яги. Создан специально для возмездия в ближнем бою.",
+      "CHAR_JOHNWICK_HERO_TURTLENECK_M_NAME_2670D855-6054-4F52-AE6E-141B9598F51A": "Костюм с водолазкой",
+      "CHAR_JOHNWICK_HERO_TURTLENECK_M_DESC_2670D855-6054-4F52-AE6E-141B9598F51A": "Старый, полностью чёрный костюм в сочетании с водолазкой — такой наряд выбирают для незаметных перемещений и возвращения себе прежнего снаряжения перед началом бури.",
+      "CHAR_JOHNWICK_HERO_DAY_M_NAME_9BFDA4AF-AB15-49C2-8017-5FE980B1F047": "Дневной костюм",
+      "CHAR_JOHNWICK_HERO_DAY_M_DESC_9BFDA4AF-AB15-49C2-8017-5FE980B1F047": "Чёрный костюм итальянского кроя, предназначенный для дневных светских мероприятий и при этом незаметно усиленный пуленепробиваемой подкладкой — на случай смертельно опасных столкновений.",
+      "CHAR_JOHNWICK_HERO_PARABELLUM_M_NAME_E6C8D291-70B6-4E69-8AB6-639EA96F3CEF": "Костюм «Парабеллум»",
+      "CHAR_JOHNWICK_HERO_PARABELLUM_M_DESC_E6C8D291-70B6-4E69-8AB6-639EA96F3CEF": "Полностью чёрный тактический костюм, созданный для тотальной войны. Обладает баллистической стойкостью и предназначен для ведения боя.",
+      "CHAR_JOHNWICK_HERO_FINALE_M_NAME_D2CDE75D-9F03-4579-9839-D4040FA4D472": "Финальный костюм",
+      "CHAR_JOHNWICK_HERO_FINALE_M_DESC_D2CDE75D-9F03-4579-9839-D4040FA4D472": "Сшитый по фигуре черный костюм-тройка (размер 42, стандартный рост), выполненный из сверхпрочного кевлара — образец актуального «баллистического шика», который идеально подойдет для любого торжественного случая и позволит мужчине выглядеть безупречно."
+    },
+    "cn": {
+      "CHAR_JOHNWICK_HERO_BABAYAGA_M_NAME": "全黑三件套西裝",
+      "CHAR_JOHNWICK_HERO_BABAYAGA_M_DESC": "这套全黑三件套西装专为「致命优雅」而打造，标志着「芭芭雅嘎」的回归——它是专为近身复仇而精心定制的战袍。",
+      "CHAR_JOHNWICK_HERO_TURTLENECK_M_NAME_2670D855-6054-4F52-AE6E-141B9598F51A": "高领西装",
+      "CHAR_JOHNWICK_HERO_TURTLENECK_M_DESC_2670D855-6054-4F52-AE6E-141B9598F51A": "一套有些年头的全黑套装，内搭高领衫；这是为了在风暴来临前低调出行、并找回旧日装备而穿戴的。",
+      "CHAR_JOHNWICK_HERO_DAY_M_NAME_9BFDA4AF-AB15-49C2-8017-5FE980B1F047": "日間西裝",
+      "CHAR_JOHNWICK_HERO_DAY_M_DESC_9BFDA4AF-AB15-49C2-8017-5FE980B1F047": "一套意式剪裁的黑色西装，专为日间社交场合打造；内衬暗藏防弹层，以备致命交火之需。",
+      "CHAR_JOHNWICK_HERO_PARABELLUM_M_NAME_E6C8D291-70B6-4E69-8AB6-639EA96F3CEF": "帕拉贝鲁姆西裝",
+      "CHAR_JOHNWICK_HERO_PARABELLUM_M_DESC_E6C8D291-70B6-4E69-8AB6-639EA96F3CEF": "一套专为全面战争而编织的全黑战术西裝。既具备抵御弹道冲击的韧性，又为实战对抗而打造。",
+      "CHAR_JOHNWICK_HERO_FINALE_M_NAME_D2CDE75D-9F03-4579-9839-D4040FA4D472": "压轴套装",
+      "CHAR_JOHNWICK_HERO_FINALE_M_DESC_D2CDE75D-9F03-4579-9839-D4040FA4D472": "一套量身定制的标准42码黑色三件套西装，采用高强度凯夫拉材质打造，融合了前沿的「防弹时尚」风格；该西装适用于各类正式场合，能让男士展现出最佳的仪态与风采。"
+    },
+    "tc": {
+      "CHAR_JOHNWICK_HERO_BABAYAGA_M_NAME": "全黑三件式西裝",
+      "CHAR_JOHNWICK_HERO_BABAYAGA_M_DESC": "這套全黑三件式西裝專為「致命優雅」而量身打造，象徵著「芭芭雅嘎」的回歸。這是專為近身復仇而精心製作的戰袍。",
+      "CHAR_JOHNWICK_HERO_TURTLENECK_M_NAME_2670D855-6054-4F52-AE6E-141B9598F51A": "高領西裝",
+      "CHAR_JOHNWICK_HERO_TURTLENECK_M_DESC_2670D855-6054-4F52-AE6E-141B9598F51A": "一套舊款的全黑套裝，內搭高領上衣；這是為了在風暴來臨前，低調地踏上旅程並取回昔日裝備而穿戴的。",
+      "CHAR_JOHNWICK_HERO_DAY_M_NAME_9BFDA4AF-AB15-49C2-8017-5FE980B1F047": "日間西裝",
+      "CHAR_JOHNWICK_HERO_DAY_M_DESC_9BFDA4AF-AB15-49C2-8017-5FE980B1F047": "一套義式剪裁的黑色西裝，專為日間社交場合量身打造；內襯暗藏防彈層，以備致命交戰之需。",
+      "CHAR_JOHNWICK_HERO_PARABELLUM_M_NAME_E6C8D291-70B6-4E69-8AB6-639EA96F3CEF": "帕拉貝倫戰術西裝",
+      "CHAR_JOHNWICK_HERO_PARABELLUM_M_DESC_E6C8D291-70B6-4E69-8AB6-639EA96F3CEF": "一套專為全面戰爭編織的全黑戰術西裝。具備防彈韌性，專為實戰而打造。",
+      "CHAR_JOHNWICK_HERO_FINALE_M_NAME_D2CDE75D-9F03-4579-9839-D4040FA4D472": "壓軸套裝",
+      "CHAR_JOHNWICK_HERO_FINALE_M_DESC_D2CDE75D-9F03-4579-9839-D4040FA4D472": "一套量身訂製的標準42碼黑色三件式西裝，採用高強度凱夫拉材質打造，融合了前沿的「防彈時尚」風格；該西裝適用於各類正式場合，能讓男士展現出最佳的儀態與風采。"
+    },
+    "jp": {
+      "CHAR_JOHNWICK_HERO_BABAYAGA_M_NAME": "全身黒のスリーピーススーツ",
+      "CHAR_JOHNWICK_HERO_BABAYAGA_M_DESC": "危険なまでの優美さを纏う、漆黒のスリーピーススーツ。それは「ババ・ヤーガ」の帰還を告げる象徴であり、至近距離での復讐のために特別に仕立てられた戦装束だ。",
+      "CHAR_JOHNWICK_HERO_TURTLENECK_M_NAME_2670D855-6054-4F52-AE6E-141B9598F51A": "タートルネックスーツ",
+      "CHAR_JOHNWICK_HERO_TURTLENECK_M_DESC_2670D855-6054-4F52-AE6E-141B9598F51A": "タートルネックを合わせた、年季の入ったオールブラックのスーツ。嵐が迫るなか、人目を忍んでかつての装備を回収しに向かった際に身にまとっていた一着だ。",
+      "CHAR_JOHNWICK_HERO_DAY_M_NAME_9BFDA4AF-AB15-49C2-8017-5FE980B1F047": "デイスーツ",
+      "CHAR_JOHNWICK_HERO_DAY_M_DESC_9BFDA4AF-AB15-49C2-8017-5FE980B1F047": "イタリアンカットの黒いスーツは、昼間の社交の場向けに特別にデザインされたもので、裏地には万が一の戦闘に備え、防弾層が隠されている。",
+      "CHAR_JOHNWICK_HERO_PARABELLUM_M_NAME_E6C8D291-70B6-4E69-8AB6-639EA96F3CEF": "パラベラムスーツ",
+      "CHAR_JOHNWICK_HERO_PARABELLUM_M_DESC_E6C8D291-70B6-4E69-8AB6-639EA96F3CEF": "総力戦のために織り上げられた、色黑のタクティカルスーツ。優れた耐衝突性と耐久性。",
+      "CHAR_JOHNWICK_HERO_FINALE_M_NAME_D2CDE75D-9F03-4579-9839-D4040FA4D472": "フィナーレスーツ",
+      "CHAR_JOHNWICK_HERO_FINALE_M_DESC_D2CDE75D-9F03-4579-9839-D4040FA4D472": "高耐久ケブラー素材で仕立てられた、サイズ42レギュラーの漆黒のスリーピーススーツ。最先端の「バリスティック・シック」を体現した一着は、あらゆるフォーマルな場にふさわしく、着る者の品格と魅力を最大限に引き立てる。"
+    }
+  }
+}

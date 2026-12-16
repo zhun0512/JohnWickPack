@@ -1,0 +1,25 @@
+{
+	"TOKEN_OUTFIT_JOHNWICK_PARABELLUM": {
+		"Id": "TOKEN_OUTFIT_JOHNWICK_PARABELLUM",
+		"Guid": "05aafa37-a71a-4f4e-94a9-7ab45f0a4a72",
+		"Type": "disguise",
+		"Subtype": "tactical",
+		"ImageId": "",
+		"RMTPrice": -1,
+		"GamePrice": -1,
+		"IsPurchasable": false,
+		"IsPublished": true,
+		"IsDroppable": false,
+		"Capabilities": [],
+		"Qualities": {},
+		"Properties": {
+			"Quality": 2,
+			"Rarity": "common",
+			"LoadoutSlot": "disguise",
+			"IsConsumable": false,
+			"RepositoryId": "7d99c959-0ff5-4108-b021-97ac2dcdec1c",
+			"OrderIndex": 21
+		},
+		"Rarity": "common"
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"645c89e0-410d-4f9d-ba65-4876fe293748": {
+		"ID_": "645c89e0-410d-4f9d-ba65-4876fe293748",
+		"CommonName": "Char_Johnwick_Hero_Turtleneck_M",
+		"Description": "char_johnwick_hero_turtleneck_m_desc_2670d855-6054-4f52-ae6e-141b9598f51a",
+		"HeroDisguiseAvailable": true,
+		"Image": "images/unlockables_override/47_outfits_johnwick_turtleneck.jpg",
+		"IsHitmanSuit": true,
+		"Name": "char_johnwick_hero_turtleneck_m_name_2670d855-6054-4f52-ae6e-141b9598f51a",
+		"Category": "",
+		"ImageTransparent": "",
+		"TokenID": "TOKEN_OUTFIT_JOHNWICK_TURTLENECK"
+	}
+}

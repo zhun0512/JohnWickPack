@@ -1,0 +1,25 @@
+{
+	"TOKEN_OUTFIT_JOHNWICK_DAY": {
+		"Id": "TOKEN_OUTFIT_JOHNWICK_DAY",
+		"Guid": "c1de131e-1ee6-4d3c-9963-2279ca5798c3",
+		"Type": "disguise",
+		"Subtype": "tactical",
+		"ImageId": "",
+		"RMTPrice": -1,
+		"GamePrice": -1,
+		"IsPurchasable": false,
+		"IsPublished": true,
+		"IsDroppable": false,
+		"Capabilities": [],
+		"Qualities": {},
+		"Properties": {
+			"Quality": 2,
+			"Rarity": "common",
+			"LoadoutSlot": "disguise",
+			"IsConsumable": false,
+			"RepositoryId": "65921f3b-1524-4b96-87a3-a9237df15f7c",
+			"OrderIndex": 21
+		},
+		"Rarity": "common"
+	}
+}

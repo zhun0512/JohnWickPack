@@ -1,0 +1,25 @@
+{
+	"TOKEN_OUTFIT_JOHNWICK_TURTLENECK": {
+		"Id": "TOKEN_OUTFIT_JOHNWICK_TURTLENECK",
+		"Guid": "3e8f6134-e46a-4645-b18d-52450827af29",
+		"Type": "disguise",
+		"Subtype": "tactical",
+		"ImageId": "",
+		"RMTPrice": -1,
+		"GamePrice": -1,
+		"IsPurchasable": false,
+		"IsPublished": true,
+		"IsDroppable": false,
+		"Capabilities": [],
+		"Qualities": {},
+		"Properties": {
+			"Quality": 2,
+			"Rarity": "common",
+			"LoadoutSlot": "disguise",
+			"IsConsumable": false,
+			"RepositoryId": "645c89e0-410d-4f9d-ba65-4876fe293748",
+			"OrderIndex": 21
+		},
+		"Rarity": "common"
+	}
+}

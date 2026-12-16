@@ -1,0 +1,14 @@
+{
+	"65921f3b-1524-4b96-87a3-a9237df15f7c": {
+		"ID_": "65921f3b-1524-4b96-87a3-a9237df15f7c",
+		"CommonName": "Char_Johnwick_Hero_Day_M",
+		"Description": "char_johnwick_hero_day_m_desc_9bfda4af-ab15-49c2-8017-5fe980b1f047",
+		"HeroDisguiseAvailable": true,
+		"Image": "images/unlockables_override/47_outfits_johnwick_day.jpg",
+		"IsHitmanSuit": true,
+		"Name": "char_johnwick_hero_day_m_name_9bfda4af-ab15-49c2-8017-5fe980b1f047",
+		"Category": "",
+		"ImageTransparent": "",
+		"TokenID": "TOKEN_OUTFIT_JOHNWICK_DAY"
+	}
+}

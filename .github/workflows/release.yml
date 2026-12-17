@@ -145,7 +145,7 @@ jobs:
 
             - name: Format
               if: ${{ steps.newVersion.outputs.new-release-version }}
-              uses: actionsx/prettier@v2
+              uses: Nerixyz/actionsx-prettier@v4
               with:
                   args: --write .
 

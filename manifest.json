@@ -82,7 +82,7 @@
 		{
 			"group": "Turtleneck Suit",
 			"name": "The Solstice Suit",
-			"tooltip": "Replace The Solstice Suit, change it into black turtle neck suit.",
+			"tooltip": "Replace The Solstice Suit, change it into black turtleneck suit.",
 			"type": "select",
 			"contentFolders": [ "modcontent/option_solsticeduck" ],
 			"blobsFolders": [ "modcontent/blobs_solsticeduck" ],

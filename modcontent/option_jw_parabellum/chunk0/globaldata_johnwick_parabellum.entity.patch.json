@@ -21,11 +21,17 @@
 						"m_eOutfitAICategory": { "type": "EOutfitAICategory", "value": "OAC_47Suit" },
 						"m_rNameTextResource": {
 							"type": "ZRuntimeResourceID",
-							"value": { "resource": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/outfits_johnwick.sweetmenutext?/char_johnwick_hero_parabellum_m_name_e6c8d291-70b6-4e69-8ab6-639ea96f3cef.sweetline].pc_sweetline", "flag": "5F" }
+							"value": {
+								"resource": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/outfits_johnwick.sweetmenutext?/char_johnwick_hero_parabellum_m_name_e6c8d291-70b6-4e69-8ab6-639ea96f3cef.sweetline].pc_sweetline",
+								"flag": "5F"
+							}
 						},
 						"m_rDescriptionTextResource": {
 							"type": "ZRuntimeResourceID",
-							"value": { "resource": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/outfits_johnwick.sweetmenutext?/char_johnwick_hero_parabellum_m_desc_e6c8d291-70b6-4e69-8ab6-639ea96f3cef.sweetline].pc_sweetline", "flag": "5F" }
+							"value": {
+								"resource": "[assembly:/localization/hitman6/conversations/ui/pro/online/repository/outfits_johnwick.sweetmenutext?/char_johnwick_hero_parabellum_m_desc_e6c8d291-70b6-4e69-8ab6-639ea96f3cef.sweetline].pc_sweetline",
+								"flag": "5F"
+							}
 						},
 						"m_bHeroDisguiseAvailable": { "type": "bool", "value": true },
 						"m_bIsHitmanSuit": { "type": "bool", "value": true }

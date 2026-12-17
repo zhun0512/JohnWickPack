@@ -108,7 +108,7 @@
 				},
 				"Clients": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [ "75b0d8f53ac6b4b7" ],
+					"value": ["75b0d8f53ac6b4b7"],
 					"postInit": true
 				},
 				"m_eidParent": {
@@ -190,7 +190,7 @@
 				},
 				"Clients": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [ "75b0d8f53ac6b4b7" ],
+					"value": ["75b0d8f53ac6b4b7"],
 					"postInit": true
 				},
 				"m_eidParent": {
@@ -230,13 +230,13 @@
 				},
 				"HeadMaterialOverride": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [ "75b0d8f53ac6b4b7" ],
+					"value": ["75b0d8f53ac6b4b7"],
 					"postInit": true
 				}
 			},
 			"events": {
 				"HitmanWetness": {
-					"T": [ "c5f7fb000da351d3", "926f886f7f939a5b", "78ebb946d6670b90", "1949da7def40e7a5" ]
+					"T": ["c5f7fb000da351d3", "926f886f7f939a5b", "78ebb946d6670b90", "1949da7def40e7a5"]
 				}
 			}
 		},
@@ -296,7 +296,7 @@
 				},
 				"Clients": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [ "75b0d8f53ac6b4b7" ],
+					"value": ["75b0d8f53ac6b4b7"],
 					"postInit": true
 				},
 				"m_eidParent": {
@@ -341,7 +341,7 @@
 				},
 				"Clients": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [ "75b0d8f53ac6b4b7" ],
+					"value": ["75b0d8f53ac6b4b7"],
 					"postInit": true
 				},
 				"m_eidParent": {
@@ -483,7 +483,7 @@
 				},
 				"Clients": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [ "75b0d8f53ac6b4b7" ],
+					"value": ["75b0d8f53ac6b4b7"],
 					"postInit": true
 				},
 				"m_eidParent": {
@@ -520,7 +520,7 @@
 				},
 				"Clients": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [ "75b0d8f53ac6b4b7" ],
+					"value": ["75b0d8f53ac6b4b7"],
 					"postInit": true
 				},
 				"m_eidParent": {
@@ -572,7 +572,7 @@
 				},
 				"Clients": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [ "75b0d8f53ac6b4b7" ],
+					"value": ["75b0d8f53ac6b4b7"],
 					"postInit": true
 				},
 				"m_eidParent": {
@@ -735,7 +735,7 @@
 			},
 			"events": {
 				"Lerp": {
-					"ConstantVector1D_04_Value": [ "4b25b39c2f5b502f" ]
+					"ConstantVector1D_04_Value": ["4b25b39c2f5b502f"]
 				}
 			}
 		},
@@ -804,7 +804,7 @@
 				},
 				"Clients": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [ "75b0d8f53ac6b4b7" ],
+					"value": ["75b0d8f53ac6b4b7"],
 					"postInit": true
 				},
 				"m_eidParent": {
@@ -885,7 +885,7 @@
 				},
 				"m_LocalColliders": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [ "b8a6e1e9b0db6eb9" ]
+					"value": ["b8a6e1e9b0db6eb9"]
 				},
 				"m_bGlobalCollidersEnabled": {
 					"type": "bool",

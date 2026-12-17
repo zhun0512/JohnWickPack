@@ -24,7 +24,7 @@
 			},
 			"events": {
 				"Lerp": {
-					"Roughness_Min_JacketOpen": [ "f5e00a9ab95422b1" ]
+					"Roughness_Min_JacketOpen": ["f5e00a9ab95422b1"]
 				}
 			}
 		},
@@ -131,7 +131,7 @@
 				},
 				"Clients": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [ "99639d2615d4d018" ],
+					"value": ["99639d2615d4d018"],
 					"postInit": true
 				},
 				"m_eidParent": {
@@ -195,7 +195,7 @@
 				},
 				"Clients": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [ "d64723ce6a199c13" ],
+					"value": ["d64723ce6a199c13"],
 					"postInit": true
 				},
 				"m_eidParent": {
@@ -226,7 +226,7 @@
 			},
 			"events": {
 				"Lerp": {
-					"ConstantVector1D_14_Value": [ "8d6dfe6268486ec2" ]
+					"ConstantVector1D_14_Value": ["8d6dfe6268486ec2"]
 				}
 			}
 		},
@@ -251,9 +251,9 @@
 			},
 			"events": {
 				"Lerp": {
-					"ConstantVector1D_06_Value": [ "8d6dfe6268486ec2", "0918b3ce27337ca1", "4bac49e73556476d" ],
-					"Normal_Bump_Scale_Shirt": [ "f5e00a9ab95422b1" ],
-					"Normal_Bump_Scale_JacketOpen": [ "f5e00a9ab95422b1" ]
+					"ConstantVector1D_06_Value": ["8d6dfe6268486ec2", "0918b3ce27337ca1", "4bac49e73556476d"],
+					"Normal_Bump_Scale_Shirt": ["f5e00a9ab95422b1"],
+					"Normal_Bump_Scale_JacketOpen": ["f5e00a9ab95422b1"]
 				}
 			}
 		},
@@ -285,7 +285,7 @@
 			},
 			"inputCopying": {
 				"ConstantVector1D_04_Value": {
-					"ConstantVector1D_04_Value": [ "2144569d3f9ad74e" ]
+					"ConstantVector1D_04_Value": ["2144569d3f9ad74e"]
 				}
 			}
 		},
@@ -310,7 +310,7 @@
 			},
 			"events": {
 				"Lerp": {
-					"Roughness_Min_Shirt": [ "f5e00a9ab95422b1" ]
+					"Roughness_Min_Shirt": ["f5e00a9ab95422b1"]
 				}
 			}
 		},
@@ -391,7 +391,7 @@
 				},
 				"Clients": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [ "4bac49e73556476d" ],
+					"value": ["4bac49e73556476d"],
 					"postInit": true
 				},
 				"m_eidParent": {
@@ -446,13 +446,13 @@
 			},
 			"inputCopying": {
 				"ConstantVector1D_06_Value": {
-					"ConstantVector1D_06_Value": [ "875fd37ceb581e17" ]
+					"ConstantVector1D_06_Value": ["875fd37ceb581e17"]
 				},
 				"ConstantVector1D_04_Value": {
-					"ConstantVector1D_04_Value": [ "875fd37ceb581e17" ]
+					"ConstantVector1D_04_Value": ["875fd37ceb581e17"]
 				},
 				"ConstantVector1D_01_Value": {
-					"ConstantVector1D_01_Value": [ "875fd37ceb581e17" ]
+					"ConstantVector1D_01_Value": ["875fd37ceb581e17"]
 				}
 			}
 		},
@@ -473,8 +473,8 @@
 			},
 			"events": {
 				"Lerp": {
-					"ConstantVector1D_14_Value": [ "0918b3ce27337ca1" ],
-					"ConstantVector1D_04_Value": [ "4bac49e73556476d", "99639d2615d4d018" ]
+					"ConstantVector1D_14_Value": ["0918b3ce27337ca1"],
+					"ConstantVector1D_04_Value": ["4bac49e73556476d", "99639d2615d4d018"]
 				}
 			}
 		},
@@ -499,7 +499,7 @@
 			},
 			"events": {
 				"Lerp": {
-					"ConstantVector1D_01_Value": [ "0918b3ce27337ca1" ]
+					"ConstantVector1D_01_Value": ["0918b3ce27337ca1"]
 				}
 			}
 		},
@@ -530,7 +530,7 @@
 			},
 			"events": {
 				"Lerp": {
-					"Diffuse_Albedo_JacketOpen": [ "f5e00a9ab95422b1" ]
+					"Diffuse_Albedo_JacketOpen": ["f5e00a9ab95422b1"]
 				}
 			}
 		},
@@ -555,7 +555,7 @@
 			},
 			"events": {
 				"Lerp": {
-					"ConstantVector1D_01_Value": [ "8d6dfe6268486ec2" ]
+					"ConstantVector1D_01_Value": ["8d6dfe6268486ec2"]
 				}
 			}
 		},
@@ -580,7 +580,7 @@
 				},
 				"HeadMaterialOverride": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [ "a90cb932072bb8bc" ],
+					"value": ["a90cb932072bb8bc"],
 					"postInit": true
 				}
 			},
@@ -708,7 +708,7 @@
 				},
 				"Clients": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [ "a90cb932072bb8bc" ],
+					"value": ["a90cb932072bb8bc"],
 					"postInit": true
 				},
 				"m_eidParent": {
@@ -988,7 +988,7 @@
 				},
 				"Clients": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [ "8d6dfe6268486ec2" ],
+					"value": ["8d6dfe6268486ec2"],
 					"postInit": true
 				},
 				"m_eidParent": {
@@ -1025,13 +1025,13 @@
 			},
 			"inputCopying": {
 				"ConstantVector1D_06_Value": {
-					"ConstantVector1D_06_Value": [ "7be2ddfbd56228a7" ]
+					"ConstantVector1D_06_Value": ["7be2ddfbd56228a7"]
 				},
 				"ConstantVector1D_14_Value": {
-					"ConstantVector1D_14_Value": [ "7be2ddfbd56228a7" ]
+					"ConstantVector1D_14_Value": ["7be2ddfbd56228a7"]
 				},
 				"ConstantVector1D_01_Value": {
-					"ConstantVector1D_01_Value": [ "7be2ddfbd56228a7" ]
+					"ConstantVector1D_01_Value": ["7be2ddfbd56228a7"]
 				}
 			}
 		},
@@ -1119,7 +1119,7 @@
 				},
 				"Clients": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [ "a90cb932072bb8bc" ]
+					"value": ["a90cb932072bb8bc"]
 				},
 				"ConstantVector1D_15_Value_op": {
 					"type": "IRenderMaterialEntity.EModifierOperation",
